@@ -1,0 +1,4 @@
+Strategy,Customers_Targeted,Expected_Incremental_Retained,Observed_IPW_Gain
+Random Targeting,720,67.1325272146703,85.60000000000001
+Risk-Based Targeting,720,112.9346503143648,128.0
+Uplift-Based Targeting,720,165.4158509233953,180.0

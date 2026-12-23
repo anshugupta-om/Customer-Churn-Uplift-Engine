@@ -1,0 +1,54 @@
+Feature,Mean_Absolute_SHAP
+num__tenure,1.2993892798627973
+num__AvgMonthlySpend,0.936700593911319
+cat__InternetService_Fiber optic,0.5120296231566712
+cat__InternetService_DSL,0.4600155857340721
+num__AddonServiceCount,0.42589561318525027
+cat__Contract_Two year,0.34612733548741315
+cat__Contract_Month-to-month,0.3346352464902057
+num__MonthlyCharges,0.3301063810312113
+cat__TenureGroup_49+ Months,0.2759586527701547
+num__TotalCharges,0.26476307213826317
+cat__PaperlessBilling_No,0.178276050910637
+cat__MultipleLines_No,0.17023351551394159
+cat__TenureGroup_0-12 Months,0.16167971269376039
+cat__OnlineBackup_No internet service,0.14575800791574667
+cat__DeviceProtection_No internet service,0.14575800791574667
+cat__OnlineSecurity_No internet service,0.14575800791574667
+cat__InternetService_No,0.14575800791574667
+cat__TechSupport_No internet service,0.14575800791574667
+cat__StreamingMovies_No internet service,0.14575800791574667
+cat__StreamingTV_No internet service,0.14575800791574667
+cat__TenureGroup_13-24 Months,0.13522326404182433
+cat__MultipleLines_Yes,0.13208637488375755
+cat__Dependents_Yes,0.13027380199736235
+cat__StreamingTV_Yes,0.125877521645192
+cat__StreamingTV_No,0.11735862926971424
+cat__gender_Male,0.11272685055289876
+cat__StreamingMovies_Yes,0.10566096128438635
+cat__Partner_Yes,0.10234344840115452
+cat__Partner_No,0.0979891209620442
+cat__StreamingMovies_No,0.09497488836080115
+cat__gender_Female,0.08777223328591252
+cat__OnlineSecurity_No,0.08509089202772203
+num__MonthlyChargeDifference,0.07953457506303369
+cat__TechSupport_No,0.07589936264949607
+cat__PaymentMethod_Credit card (automatic),0.07160971130577265
+cat__PaymentMethod_Bank transfer (automatic),0.06974897209928314
+cat__PhoneService_No,0.06798733423488136
+cat__MultipleLines_No phone service,0.06798733423488136
+cat__PaymentMethod_Electronic check,0.06418953533769177
+num__SupportSecurityCount,0.06185894551109546
+cat__OnlineSecurity_Yes,0.06114248167104219
+cat__OnlineBackup_No,0.05750986349642066
+cat__TechSupport_Yes,0.052790786952527195
+cat__TenureGroup_25-48 Months,0.05007717255823012
+bin__SeniorCitizen,0.04555395085151624
+cat__OnlineBackup_Yes,0.043019346135204986
+cat__Dependents_No,0.04291548464112123
+cat__PaymentMethod_Mailed check,0.03896071692383258
+cat__Contract_One year,0.034229141452859504
+cat__PaperlessBilling_Yes,0.01641779749224675
+cat__PhoneService_Yes,0.014598152863960432
+cat__DeviceProtection_No,0.01133166128746749
+cat__DeviceProtection_Yes,0.0017660583027179226
