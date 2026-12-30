@@ -25,7 +25,7 @@ def load_model():
 def load_sample_data():
 
     return pd.read_csv(
-        ROOT / "data/raw/Telco-Customer-Churn.csv"
+        ROOT / "assets/customer_template.csv"
     )
 
 
